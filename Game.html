@@ -1,0 +1,15 @@
+print("🔥 Bem-vindo ao RPG simples!")
+
+vida_jogador = 100
+vida_inimigo = 50
+
+print("Um inimigo apareceu! 🐺")
+
+ataque = input("Você quer atacar? (sim/não): ")
+
+if ataque == "sim":
+    print("Você atacou o inimigo! ⚔️")
+    vida_inimigo = vida_inimigo - 20
+    print("Vida do inimigo:", vida_inimigo)
+else:
+    print("Você fugiu 😅")
